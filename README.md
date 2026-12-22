@@ -1,6 +1,6 @@
 <h1>Hi, I'm Gerald Villaver 👋</h1>
 
-**Junior Full Stack Developer** from Zamboanga del Norte, Philippines 🇵🇭. I build and maintain web and mobile apps, and I also do IT support.
+**AI & Full Stack Developer** from Philippines 🇵🇭. I build and maintain web and mobile apps, and I also do IT support.
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=EC8A23&lines=Gerald+Villaver;Junior+Full+Stack+Developer;Web+%26+Mobile+Apps;IT+Support)](https://git.io/typing-svg)
 
