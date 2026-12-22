@@ -29,8 +29,8 @@
 ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-%23EA4B71.svg?style=for-the-badge&logo=n8n&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/canva-%2300C4CC.svg?style=for-the-badge&logo=canva&logoColor=white)
 
 ---
 
@@ -39,7 +39,7 @@
 | Project | Description | Stack |
 |---|---|---|
 | **[SwiftSlip](https://github.com/mangroveprot/swiftslip)** | Internal web system for time records, forms, approval requests, and asset inventory | React, Express, TypeScript, Supabase |
-| **[Gcare](https://github.com/mangroveprot/app-qasma.git)** | Appointment and scheduling system for the Guidance Office with QR code support. Built as the sole programmer. Won the Best Capstone Project Award | Flutter, Dart |
+| **[Gcare](https://github.com/mangroveprot/app-qasma.git)** | Appointment and scheduling system for the Guidance Office with QR code support. Built as the sole programmer. Won the Best Capstone Project Award | Flutter, Dart, Node.js, Express, MongoDB, TypeScript |
 
 ---
 
