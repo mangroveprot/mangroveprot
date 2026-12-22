@@ -39,7 +39,7 @@
 | Project | Description | Stack |
 |---|---|---|
 | **[SwiftSlip](https://github.com/mangroveprot/swiftslip)** | Internal web system for time records, forms, approval requests, and asset inventory | React, Express, TypeScript, PostgreSQL |
-| **QR Code-Enabled Appointment and Scheduling Manager** | Capstone app for the Guidance Services. Built as the sole programmer. Won the Best Capstone Project Award | Flutter, Dart |
+| **[Gcare](https://github.com/mangroveprot/app-qasma.git)** | Appointment and scheduling system for the Guidance Office with QR code support. Built as the sole programmer. Won the Best Capstone Project Award | Flutter, Dart |
 
 ---
 
