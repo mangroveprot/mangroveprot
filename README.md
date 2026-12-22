@@ -2,7 +2,7 @@
 
 **AI & Full Stack Developer** from Philippines 🇵🇭. I build and maintain web and mobile apps, and I also do IT support.
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=EC8A23&lines=Gerald+Villaver;AI+%26+Full+Stack+Developer;Web+%26+Mobile+Apps;IT+Support)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=EC8A23&lines=Gerald+Villaver;AI+%26+Full+Stack+Developer;IT+Support)](https://git.io/typing-svg)
 
 ---
 
@@ -39,7 +39,7 @@
 | Project | Description | Stack |
 |---|---|---|
 | **[SwiftSlip](https://github.com/mangroveprot/swiftslip)** | Internal web system for time records, forms, approval requests, and asset inventory, with AI features | React, Express, TypeScript, Supabase, Gemini |
-| **[Gcare](https://github.com/mangroveprot/app-qasma.git)** | Appointment and scheduling system for the Guidance Office with QR code support. Built as the sole programmer. Won the Best Capstone Project Award | Flutter, Dart, Node.js, Express, MongoDB, TypeScript |
+| **[Gcare](https://github.com/mangroveprot/app-qasma.git)** | Mobile app for appointment scheduling at the Guidance Office, with QR code support. Built as the sole programmer. Won the Best Capstone Project Award | Flutter, Dart, Node.js, Express, MongoDB, TypeScript |
 
 ---
 
